@@ -1,0 +1,1 @@
+import{D as e}from"./utils-kiKAuf1P.js";import"./utils-Bt1c0T20.js";import{t}from"./session-C9OFlmz9.js";async function n(){return t.getAccessToken()?null:e(`/sign-in`)}export{n as clientLoader};

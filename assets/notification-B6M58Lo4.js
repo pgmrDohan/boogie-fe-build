@@ -1,0 +1,1 @@
+import{O as e,S as t,k as n}from"./user-DJnzmhpi.js";var r=()=>t.get(`/notification`),i=e=>t.put(`/user/notification`,{allowNotification:e}),a={all:[`notifications`]},o=()=>n({queryKey:a.all,queryFn:r}),s=()=>e({mutationFn:i});export{s as n,o as t};

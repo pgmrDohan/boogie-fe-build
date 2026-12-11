@@ -1,0 +1,1 @@
+import{n as e,o as t}from"./components-B-JnctMe.js";import{t as n}from"./jsx-runtime-TcHjmrtG.js";import"./index-client-loader-C8MlMQkx.js";var r=n(),i=t(function(){return(0,r.jsx)(e,{})});export{i as default};

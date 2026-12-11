@@ -1,0 +1,1 @@
+import{D as e}from"./utils-kiKAuf1P.js";import"./utils-Bt1c0T20.js";import{n as t}from"./flags-CrRyK1hB.js";async function n({request:n}){if(!t.hasAcceptedTerms()){let{pathname:t,search:r}=new URL(n.url);return e(`/terms?next=${encodeURIComponent(t+r)}`)}return null}export{n as clientLoader};

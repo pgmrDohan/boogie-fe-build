@@ -1,0 +1,1 @@
+import{c as e}from"./utils-Bt1c0T20.js";var t=`isOnboarding`,n=`acceptedEulaVersion`,r=`ugc-2026-11-17`,i={isOnboarded:()=>e.get(t)===`true`,setOnboarded:()=>e.set(t,`true`),hasAcceptedTerms:()=>e.get(n)===r,acceptTerms:()=>{e.set(n,r),e.set(`acceptedEulaAt`,new Date().toISOString())}};export{i as n,r as t};

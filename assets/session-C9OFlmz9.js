@@ -1,0 +1,1 @@
+import{c as e}from"./utils-Bt1c0T20.js";var t=`accessToken`,n=`refreshToken`,r=`userId`,i={keys:{accessToken:t,userId:r},getAccessToken:()=>e.get(t),getUserId:()=>e.get(r),save({accessToken:i,refreshToken:a,userId:o}){e.set(t,i),e.set(n,a),e.set(r,o)},clear(){e.remove(t),e.remove(n),e.remove(r)}};export{i as t};
